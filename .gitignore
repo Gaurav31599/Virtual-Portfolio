@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.npm-cache/
+chrome-profile/
+.DS_Store
+
+node_modules/
+dist/
+.npm-cache/
+chrome-profile/
+.env
+.env.local
+.env.*
+!.env.example
