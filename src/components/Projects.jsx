@@ -7,8 +7,8 @@ function Projects() {
     <section id="projects" className="section-shell">
       <SectionTitle
         eyebrow="Featured work"
-        title="Decision systems recruiters can inspect"
-        description="Two ready analytics builds and two next projects, framed as a 2023-present portfolio built after the MSc and alongside manufacturing process work."
+        title="Production-shaped ML systems recruiters can inspect"
+        description="Deployed apps, tested Python pipelines, and notebook-to-source rebuilds across healthcare, finance, manufacturing, macro intelligence, NLP, computer vision, and graph ML."
       />
       <div className="grid gap-5 lg:grid-cols-2">
         {projects.map((project, index) => (
