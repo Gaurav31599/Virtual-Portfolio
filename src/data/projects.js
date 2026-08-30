@@ -1,5 +1,19 @@
 export const projects = [
   {
+    title: "AutoRAG-Eval",
+    slug: "AutoRag-Eval",
+    status: "Ready",
+    category: "RAG Evaluation / AI Quality Engineering",
+    description:
+      "RAG evaluation harness with config-driven retrieval, RAGAS metrics, CI regression gates, self-explaining diagnostics, cost tracking, and a live Streamlit dashboard.",
+    tags: ["Python", "RAGAS", "Chroma", "Streamlit", "GitHub Actions", "RAG"],
+    accent: "mint",
+    links: {
+      live: "https://autorag-eval.streamlit.app/",
+      github: "https://github.com/Gaurav31599/AutoRag-Eval",
+    },
+  },
+  {
     title: "Cardiac Risk Prediction",
     slug: "Cardiac-Risk-Prediction",
     status: "Ready",

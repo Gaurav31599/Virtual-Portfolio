@@ -8,7 +8,7 @@ function Projects() {
       <SectionTitle
         eyebrow="Featured work"
         title="Production-shaped ML systems recruiters can inspect"
-        description="Deployed apps, tested Python pipelines, and notebook-to-source rebuilds across healthcare, finance, manufacturing, macro intelligence, NLP, computer vision, and graph ML."
+        description="Deployed apps, tested Python pipelines, RAG evaluation systems, and notebook-to-source rebuilds across healthcare, finance, manufacturing, macro intelligence, NLP, computer vision, and graph ML."
       />
       <div className="grid gap-5 lg:grid-cols-2">
         {projects.map((project, index) => (
